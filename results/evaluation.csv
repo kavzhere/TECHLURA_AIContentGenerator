@@ -1,0 +1,8 @@
+
+product_name,strategy,temperature,relevance,accuracy,tone,format,observations
+Glow C Serum,zero_shot,0.2,5,3,5,4,"Includes unsupported morning and night usage details."
+Glow C Serum,few_shot,0.2,5,4,4,4,"Simple and relevant but includes unsupported expertly crafted wording."
+Glow C Serum,structured,0.2,5,5,5,5,"Follows format and identifies missing information."
+Glow C Serum,zero_shot,0.9,5,2,5,4,"Includes unsupported all skin types claim."
+Glow C Serum,few_shot,0.9,5,4,4,4,"Relevant and readable but adds unsupported descriptive wording."
+Glow C Serum,structured,0.9,5,5,5,5,"Follows format and clearly identifies missing information."

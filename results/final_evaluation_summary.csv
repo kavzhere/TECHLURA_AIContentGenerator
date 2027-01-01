@@ -1,0 +1,7 @@
+temperature,strategy,relevance,accuracy,tone,format,overall_average
+0.2,few_shot,4.83,3.25,4.25,3.92,4.06
+0.2,structured,5.0,3.67,5.0,5.0,4.67
+0.2,zero_shot,4.83,2.42,4.92,4.0,4.04
+0.9,few_shot,4.92,3.58,4.25,3.92,4.17
+0.9,structured,5.0,3.58,5.0,5.0,4.64
+0.9,zero_shot,4.83,2.08,4.92,4.0,3.96

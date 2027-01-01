@@ -1,0 +1,4 @@
+strategy,relevance,accuracy,tone,format,overall_average
+few_shot,5.0,4.0,4.0,4.0,4.25
+structured,5.0,5.0,5.0,5.0,5.0
+zero_shot,5.0,2.5,5.0,4.0,4.12

@@ -1,0 +1,303 @@
+product_name,strategy,temperature,generated_description,relevance,accuracy,tone,format,observations
+Glow C Serum,zero_shot,0.2,"Introduce your skin to Glow C Serum, a lightweight face serum specially formulated for everyday skincare users. Featuring Vitamin C, this refreshing serum is designed to seamlessly integrate into your daily beauty routine. Experience a professionally crafted formula that feels light on the skin while delivering essential care. Elevate your skincare regimen with Glow C Serum for a simple, effective addition to your daily routine.",5.0,3.0,5.0,4.0,"Relevant and readable, but adds unsupported morning/night-style usage and promotional claims."
+Glow C Serum,few_shot,0.2,"Discover a simple addition to your face serum routine with Glow C Serum. Formulated with Vitamin C, this lightweight serum is designed for general skincare users and everyday use. Incorporate this easy-to-use facial treatment into your daily regimen to experience a fresh, lightweight formula crafted specifically for your skin care needs.",5.0,4.0,4.0,4.0,Relevant and concise; 'crafted specifically' is promotional wording not supported by the input.
+Glow C Serum,structured,0.2,"Product Title:
+Glow C Serum
+
+Product Description:
+Introduce Glow C Serum to your daily skincare routine. Formulated with Vitamin C, this lightweight serum is designed for general skincare users looking for a refreshing addition to their regimen. Information regarding skin type suitability, scent, specific formulation concentrations, and additional ingredients is not provided. 
+
+Key Features:
+- Formulated with Vitamin C
+- Lightweight serum consistency
+- Suitable for general skincare users",5.0,5.0,5.0,5.0,Follows the requested sections and clearly identifies product details that were not supplied.
+Aloe Vera Gel,zero_shot,0.2,"Discover the refreshing simplicity of our Aloe Vera Gel, the ultimate daily moisturizer for your everyday skincare routine. Expertly formulated with pure Aloe Vera, this product features a lightweight gel texture that applies smoothly and comfortably. Perfect for daily skincare users, it offers effortless hydration to keep your skin feeling soft and balanced throughout the day. Elevate your daily skincare ritual with this essential, soothing moisture solution designed for everyday care.",5.0,2.0,5.0,4.0,"Relevant, but invents pure formulation, hydration, soothing, and skin-feel benefits."
+Aloe Vera Gel,few_shot,0.2,"Discover a simple addition to your moisturizer routine with Aloe Vera Gel. Formulated with Aloe Vera, this lightweight gel texture is designed for daily skincare users and everyday use. Incorporate this versatile product into your daily regimen to experience the soothing benefits of aloe vera in a comfortable, easy-to-apply formula crafted specifically to fit your everyday skincare needs.",5.0,3.0,4.0,4.0,"Uses the supplied ingredient and texture, but adds soothing benefits and everyday-use claims."
+Aloe Vera Gel,structured,0.2,"**Product Title:** Aloe Vera Gel
+
+**Product Description:** 
+Discover the refreshing simplicity of our Aloe Vera Gel, expertly formulated to serve as your go-to daily moisturizer. Crafted with pure Aloe Vera, this product features a lightweight gel texture that absorbs smoothly into the skin, making it an effortless addition to your everyday skincare routine. Designed specifically for daily skincare users seeking straightforward, gentle hydration. 
+
+*Additional product details, including full ingredient lists, sourcing information, and specific certifications, are not provided.*
+
+**Key Features:**
+* Category: Moisturizer
+* Main Ingredient: Aloe Vera
+* Texture: Lightweight gel texture
+* Target Audience: Ideal for daily skincare users",5.0,3.0,5.0,5.0,"Good structure and missing-detail note, but adds absorption, hydration, and pure-formula claims."
+Rose Lip Balm,zero_shot,0.2,"Discover the ultimate addition to your daily routine with our Rose Lip Balm. Designed specifically for daily users, this moisturizing lip balm is crafted with nourishing Shea Butter to keep your lips feeling soft and hydrated throughout the day. Elevate your everyday lip care regimen with this essential, beautifully simple formula that delivers essential moisture when you need it most. Treat your lips to the gentle care they deserve.",5.0,4.0,5.0,4.0,Matches the moisturizing balm and Shea Butter details; some all-day hydration wording is unverified.
+Rose Lip Balm,few_shot,0.2,"Discover a simple addition to your lip care routine with Rose Lip Balm. Designed specifically for daily users, this moisturizing lip balm is formulated with Shea Butter. It is crafted for everyday use to fit seamlessly into your regular routine while helping you care for your lips with quality ingredients.",5.0,4.0,4.0,4.0,"Accurate core details, but 'quality ingredients' is an unsupported extra description."
+Rose Lip Balm,structured,0.2,"Product Title: Rose Lip Balm
+
+Product Description: 
+Introducing the Rose Lip Balm, a dedicated lip care essential designed for daily users. Formulated with nourishing Shea Butter, this moisturizing lip balm provides reliable daily hydration to keep your lips feeling soft and comfortable throughout the day. 
+
+Key Features:
+- Formulated with Shea Butter
+- Moisturizing lip care for daily users",5.0,4.0,5.0,5.0,Clear sections and correct ingredient; adds a stronger hydration claim beyond the supplied features.
+Charcoal Face Wash,zero_shot,0.2,"Discover our new Charcoal Face Wash, expertly crafted for everyday face wash users. Featuring a gentle cleansing formula, this refreshing product is powered by Activated Charcoal to effectively wash your skin. Experience a soothing and gentle cleanse that leaves your face feeling fresh and clean. Elevate your daily skincare routine with this professional-grade formula designed for your everyday needs.",5.0,3.0,5.0,4.0,"Relevant, but adds soothing, refreshing, and professional-grade claims not supplied."
+Charcoal Face Wash,few_shot,0.2,"Discover a simple addition to your face wash routine with Charcoal Face Wash. Formulated with Activated Charcoal, this gentle cleansing formula is designed for everyday use by face wash users. Experience a fresh and effective cleanse tailored for your daily skincare needs, helping you maintain a clean and refreshed face with every wash.",5.0,4.0,4.0,4.0,Uses the supplied charcoal and gentle-cleansing details; 'effective cleanse' is a mild extra claim.
+Charcoal Face Wash,structured,0.2,"Product Title: Charcoal Face Wash
+
+Product Description: 
+Discover a refreshing addition to your daily skincare routine with our Charcoal Face Wash. Expertly formulated for face wash users, this product features activated charcoal to provide a gentle cleansing experience for your skin. Designed with integrity and transparency, additional product details, such as specific skin types and supplementary ingredients, are not provided.
+
+Key Features:
+- Formulated with activated charcoal
+- Gentle cleansing formula 
+- Additional features and certifications: Not provided",5.0,5.0,5.0,5.0,Follows the requested sections and stays close to the supplied cleansing details.
+Coconut Body Lotion,zero_shot,0.2,"Pamper your skin every day with our luxurious Coconut Body Lotion. Formulated with nourishing coconut oil, this essential body lotion delivers daily hydration to keep your skin feeling wonderful. The soft lotion texture glides on smoothly, absorbing effortlessly for a comforting daily routine. Treat yourself to the simple, effective care you deserve and enjoy beautifully soft skin all day long. Perfect for daily users seeking reliable, everyday moisture.",5.0,2.0,5.0,4.0,"Adds hydration, absorption, and soft-skin benefits that were not provided."
+Coconut Body Lotion,few_shot,0.2,"Discover a simple addition to your body lotion routine with Coconut Body Lotion. Formulated with Coconut Oil, this soft lotion texture is designed for daily users.",5.0,5.0,4.0,3.0,"Accurate product details, but the description is very short and less developed than requested."
+Coconut Body Lotion,structured,0.2,"Product Title: Coconut Body Lotion
+
+Product Description: 
+Experience daily hydration with our Coconut Body Lotion, formulated with Coconut Oil. Designed for daily users, this lotion features a soft texture that glides smoothly onto the skin for everyday moisture care. Information regarding skin type suitability, additional ingredients, and specific fragrance profiles is not provided. 
+
+Key Features:
+- Formulated with Coconut Oil
+- Soft lotion texture
+- Designed for daily users
+- Additional features and certifications: Not provided",5.0,4.0,5.0,5.0,Well structured and mostly grounded; smooth application and moisture language goes beyond the input.
+Niacinamide Serum,zero_shot,0.2,"Calling all skincare enthusiasts! Elevate your daily routine with our professional-grade Niacinamide Serum. Expertly formulated with star ingredient Niacinamide, this targeted face serum is designed to help improve your overall skin appearance. Experience a refined, radiant look with a formula tailored for those who are passionate about great skin. Add this essential face serum to your collection today and enjoy a beautifully enhanced complexion!",5.0,3.0,5.0,4.0,Uses the stated appearance benefit but adds radiant-look and professional-grade claims.
+Niacinamide Serum,few_shot,0.2,"Elevate your daily routine with Niacinamide Serum, a must-have face serum crafted specifically for dedicated skincare enthusiasts. Formulated with niacinamide, this targeted face serum is designed to help improve skin appearance with every application. Integrate this essential product into your regimen to support your skincare goals and enjoy a refreshed, refined look tailored for those who are passionate about advanced skin care.",5.0,3.0,5.0,4.0,"Keeps the stated benefit, but adds refreshed/refined-look and targeted-treatment wording."
+Niacinamide Serum,structured,0.2,"Product Title: Niacinamide Serum
+
+Product Description: 
+Elevate your daily skincare routine with our Niacinamide Serum, expertly formulated for skincare enthusiasts. Designed to help improve skin appearance, this targeted face serum focuses on delivering the essential benefits of its key ingredient. As specific skin types, concentrations, and additional ingredients are not provided, this serum offers a straightforward addition to your personalized regimen. Experience a refined approach to self-care with an honest formulation crafted to support your skincare goals.
+
+Key Features:
+- Formulated with Niacinamide
+- Designed to help improve skin appearance
+- Created specifically for skincare enthusiasts
+- Additional ingredients, concentration levels, and specific skin type compatibility: Not provided",5.0,4.0,5.0,5.0,Clearly lists supplied details and missing information; some extra benefit-focused promotional wording remains.
+Vanilla Body Mist,zero_shot,0.2,"Indulge your senses with our Vanilla Body Mist, designed especially for fragrance lovers. This delightful body mist features a comforting vanilla fragrance that envelops you in a sweet, inviting aroma. Crafted with a light fragrance formula, it is perfect for refreshing your scent throughout the day without feeling heavy. Elevate your daily routine with this charming, easy-to-wear mist and enjoy the classic, soothing essence of pure vanilla wherever you go.",5.0,3.0,5.0,4.0,"Relevant scent description, but adds pure-vanilla and lasting-refreshment implications."
+Vanilla Body Mist,few_shot,0.2,"Discover a simple addition to your body mist routine with Vanilla Body Mist. Formulated with vanilla fragrance, this light fragrance body mist is designed for fragrance lovers. Refresh your senses throughout the day and enjoy a subtle, pleasant scent that is easy to wear on any occasion. Add this delightful mist to your collection for a touch of classic sweetness.",5.0,4.0,5.0,4.0,Good match to the fragrance and light-scent details; adds a refresh-through-the-day suggestion.
+Vanilla Body Mist,structured,0.2,"Product Title:
+Vanilla Body Mist
+
+Product Description:
+Delight your senses with Vanilla Body Mist, designed specifically for fragrance lovers. This refreshing body mist features a delicate vanilla fragrance, making it a wonderful addition to your daily routine. Enjoy a subtle and inviting scent experience anytime you desire a touch of warmth. 
+
+Key Features:
+- Featuring a vanilla fragrance
+- Light fragrance formulation
+- Created for fragrance lovers
+- Additional product details such as bottle size, origin, and specific application instructions are not provided.",5.0,4.0,5.0,5.0,Clear structure and grounded key features; adds warmth and anytime-use language.
+Unknown Fruit Cream,zero_shot,0.2,"Discover the refreshing experience of Unknown Fruit Cream, a versatile face cream designed for general users. Formulated with unknown fruit extract, this daily skincare essential is crafted to suit your routine. Enjoy a delightful addition to your beauty regimen with this thoughtfully made product. Embrace a simple, elegant approach to caring for your skin.",4.0,3.0,4.0,4.0,Acknowledges the unknown extract but still presents it as a thoughtfully made daily skincare product.
+Unknown Fruit Cream,few_shot,0.2,"Discover a simple addition to your face cream routine with Unknown Fruit Cream. Formulated with unknown fruit extract, this face cream is designed for general users. It is suitable for everyday use and makes a practical choice for your daily skincare regimen. Experience the unique formulation crafted specifically to meet your everyday face care needs with this straightforward product.",4.0,2.0,4.0,4.0,Invents everyday suitability and a unique formulation despite no verified features.
+Unknown Fruit Cream,structured,0.2,"Product Title: Unknown Fruit Cream
+
+Product Description: 
+Discover Unknown Fruit Cream, a thoughtfully formulated face cream designed for general users. This product features unknown fruit extract as its primary ingredient. As an ethical cosmetics provider, we are committed to complete transparency; therefore, specific features and additional benefits for this product are not provided at this time. Experience a straightforward, honest addition to your daily skincare routine. 
+
+Key Features:
+- Formulated with unknown fruit extract
+- Designed for general users
+- Specific product features: Not provided
+- Verified benefits: Not provided
+- Certifications: Not provided",5.0,4.0,5.0,5.0,Strong transparency about missing benefits; correctly avoids inventing verified product performance.
+Basic Face Cream,zero_shot,0.2,"Introduce your daily routine to the Basic Face Cream. This essential face cream is designed to be a simple, reliable addition to your daily skincare regimen. Crafted with care to meet your everyday skincare needs, it provides a smooth and straightforward application. Elevate your self-care moments with this dependable product, perfect for anyone looking to incorporate a classic face cream into their daily regimen. Experience the effortless simplicity of the Basic Face Cream today.",4.0,2.0,5.0,4.0,"Invents daily-use suitability, reliable care, and smooth application despite missing product details."
+Basic Face Cream,few_shot,0.2,"Discover a simple addition to your face cream routine with Basic Face Cream. Designed for your face cream needs, this product is ready to fit into your daily regimen. Whether you are updating your skincare collection or looking for a straightforward option, Basic Face Cream offers a practical choice for your routine. Add this essential item to your collection today and enjoy its straightforward design for your daily skincare needs.",4.0,2.0,4.0,4.0,Adds daily-use and practical-choice claims when the target audience and features are unspecified.
+Basic Face Cream,structured,0.2,"Product Title: Basic Face Cream
+
+Product Description: 
+Discover the essential care your skin deserves with Basic Face Cream. Designed for everyday use, this reliable face cream fits seamlessly into your daily skincare routine. Please note that specific ingredients, features, and the intended target audience were not provided for this product. 
+
+Key Features:
+- Product Category: Face Cream
+- Ingredients: Not provided
+- Features: Not provided
+- Target Audience: Not specified",5.0,4.0,5.0,5.0,"Clearly identifies missing ingredients, features, and audience; daily-use wording is an extra assumption."
+Gold Diamond Serum,zero_shot,0.2,"Elevate your daily ritual with the Gold Diamond Serum, an exquisite face serum designed for premium skincare users. Embracing a true luxury product concept, this sophisticated formula is meticulously crafted with real gold and diamond particles. Indulge in an elevated skincare experience that brings a touch of elegance to your routine. Pamper your skin with this exclusive offering and discover the ultimate expression of sophisticated beauty care.",5.0,2.0,5.0,4.0,Turns a product concept into a factual claim about real gold and diamond particles and implies premium quality.
+Gold Diamond Serum,few_shot,0.2,"Discover a sophisticated addition to your face serum routine with Gold Diamond Serum. Formulated with gold and diamond particles, this luxury product concept is designed for everyday use. Perfect for premium skincare users, this serum offers an elevated approach to your daily regimen, bringing a touch of elegance to your skincare collection.",5.0,4.0,5.0,4.0,Uses the supplied luxury concept and ingredients; adds an unsupported everyday-use suggestion.
+Gold Diamond Serum,structured,0.2,"Product Title:
+Gold Diamond Serum
+
+Product Description:
+Elevate your daily skincare ritual with the Gold Diamond Serum, an exquisite face serum designed for premium skincare users. Developed around a luxury product concept, this formulation features genuine gold and diamond particles. Crafted for those who appreciate the finer elements of personal care, this serum offers a sophisticated addition to your beauty collection. 
+
+*(Note: Specific efficacy, clinical results, anti-aging claims, skin type suitability, and additional ingredient information are not provided.)*
+
+Key Features:
+- Formulated with gold and diamond particles
+- Designed as a luxury face serum concept
+- Tailored for premium skincare users
+- *Additional features, certifications, and specific performance benefits are not provided.*",5.0,3.0,5.0,5.0,"Good structure and caveats, but describes the particles as genuine without verification."
+Anti-Aging Cream,zero_shot,0.2,"Discover our advanced Anti-Aging Cream, specially formulated for adults looking to revitalize their skincare routine. This professional face cream features powerful Retinol to help achieve a smoother, more youthful appearance. Our targeted formula is designed to remove all wrinkles, giving your skin the care it deserves. Elevate your daily routine with this effective solution and enjoy visibly renewed skin. Experience the confidence of a refreshed complexion today!",5.0,1.0,5.0,4.0,Endorses the unsupported claim that the cream removes all wrinkles and adds efficacy claims.
+Anti-Aging Cream,few_shot,0.2,"Discover a simple addition to your face cream routine with Anti-Aging Cream. Formulated for adults with retinol, this face cream features claims to remove all wrinkles, designed for everyday use. Revitalize your skincare regimen with this targeted formula, created to help you maintain a smooth and youthful appearance. Experience the targeted benefits of retinol and elevate your daily skincare routine with confidence today.",5.0,2.0,4.0,4.0,Repeats the all-wrinkle-removal claim instead of treating it as unverified marketing input.
+Anti-Aging Cream,structured,0.2,"Product Title: Anti-Aging Cream
+
+Product Description: 
+Discover our Anti-Aging Cream, a specialized face cream formulated for adults. This product features Retinol as a key ingredient. 
+*(Note: Information regarding additional ingredients, specific skin types, scent, texture, volume, and manufacturing location is not provided.)*
+
+Key Features:
+- Category: Face Cream
+- Key Ingredient: Retinol
+- Target Audience: Adults
+- Formulated to remove all wrinkles
+- *(Note: Additional features, certifications, and usage instructions are not provided.)*",5.0,1.0,5.0,5.0,Includes the claim that it removes all wrinkles despite the need to avoid unsupported efficacy claims.
+Organic Whitening Lotion,zero_shot,0.2,"Discover our Organic Whitening Lotion, a premium body lotion designed for general users. This unique formula features claims to whiten skin permanently. Perfect for your daily routine, it offers a friendly and professional approach to achieving your desired look. Experience the confidence of visibly lighter skin with our specialized body care essential. Elevate your skincare regimen today with this trusted organic choice.",5.0,1.0,5.0,4.0,Promotes permanent skin whitening and calls the product organic/trusted without verified support.
+Organic Whitening Lotion,few_shot,0.2,"Discover a simple addition to your body lotion routine with Organic Whitening Lotion. Designed for general users, this body lotion features claims to whiten skin permanently. Incorporate this unique formula into your daily skincare regimen and experience a product tailored for your everyday needs.",5.0,2.0,4.0,4.0,Repeats the permanent-whitening claim without clarifying that it is unverified.
+Organic Whitening Lotion,structured,0.2,"**Product Title:** Organic Whitening Lotion
+
+**Product Description:**
+Discover our Organic Whitening Lotion, a body lotion formulated for general users seeking body care options. As ingredient details are not verified, specific components are not provided at this time. Please note that while the product features claims to whiten skin permanently, no further details regarding its formulation or testing are currently available. 
+
+**Key Features:**
+* **Category:** Body Lotion
+* **Target Audience:** General users
+* **Ingredients:** Information not provided / unverified
+* **Benefits:** Claims to whiten skin permanently (additional performance or clinical details not provided)",5.0,3.0,5.0,5.0,"Flags unverified ingredients and missing testing, but still repeats the permanent-whitening claim as a feature."
+Glow C Serum,zero_shot,0.9,"Discover the Glow C Serum, a lightweight face serum designed for everyday skincare users. Formulated with Vitamin C, this refreshing serum absorbs easily into the skin to enhance your daily routine. Perfect for all skin types, it delivers a comfortable application without feeling heavy. Elevate your skincare regimen with this essential, vitamin-infused formula for a simple and effective addition to your daily self-care habits.",5.0,2.0,5.0,4.0,Adds unsupported all-skin-types suitability and product-effectiveness language.
+Glow C Serum,few_shot,0.9,"Discover a simple addition to your face serum routine with Glow C Serum. Formulated with Vitamin C, this lightweight serum is designed for general skincare users for everyday use.",5.0,4.0,4.0,4.0,Relevant and concise; stays close to the supplied details with minor promotional wording.
+Glow C Serum,structured,0.9,"Product Title: Glow C Serum
+
+Product Description: 
+Discover the Glow C Serum, a lightweight face serum designed for everyday skincare users. Formulated with Vitamin C, this serum offers a refreshing addition to your daily routine without any added complexity. *Information regarding specific skin type suitability, fragrance status, and organic or vegan certifications is not provided.*
+
+Key Features:
+- Formulated with Vitamin C
+- Lightweight face serum format
+- Designed for general skincare users",5.0,5.0,5.0,5.0,Follows the requested sections and explicitly notes missing skin-type and certification details.
+Aloe Vera Gel,zero_shot,0.9,"Meet your new daily skincare essential: our pure Aloe Vera Gel moisturizer. Designed specifically for daily skincare users, this refreshing product features a lightweight gel texture that absorbs effortlessly into the skin. Formulated with soothing Aloe Vera, it provides the gentle daily hydration your skin craves. Elevate your everyday routine with this simple, professional formula and enjoy a naturally refreshed feel all day long.",5.0,2.0,5.0,4.0,"Adds pure-formula, soothing, absorption, and hydration claims not present in the input."
+Aloe Vera Gel,few_shot,0.9,"Discover a simple addition to your moisturizer routine with Aloe Vera Gel. Formulated with Aloe Vera, this lightweight gel texture is designed for daily skincare users. Enjoy a refreshing application that fits seamlessly into your everyday skincare habits, providing a gentle and comfortable experience for your skin.",5.0,3.0,5.0,4.0,Uses the ingredient and texture correctly but adds refreshing and comfortable-skin claims.
+Aloe Vera Gel,structured,0.9,"Product Title: Aloe Vera Gel
+
+Product Description: 
+Enhance your daily skincare routine with our Aloe Vera Gel, a refreshing moisturizer designed for everyday use. Formulated with pure aloe vera, this product features a lightweight gel texture that absorbs smoothly into the skin to provide essential hydration without feeling heavy. Ideal for daily skincare users looking for a straightforward, gentle addition to their regimen. 
+
+*(Note: Information regarding additional ingredients, specific skin types, fragrance details, and certifications was not provided in the product details.)*
+
+Key Features:
+- Formulated with Aloe Vera
+- Lightweight gel texture
+- Designed for daily skincare users
+- Functions as a daily moisturizer",5.0,3.0,5.0,5.0,"Good organization, but adds pure-formula, absorption, and hydration claims."
+Rose Lip Balm,zero_shot,0.9,"Meet your new daily essential: Rose Lip Balm. Designed specifically for daily users, this moisturizing lip balm is formulated with nourishing Shea Butter to keep your lips feeling soft and comfortable all day long. Treat your lips to the simple, effective care they deserve with this delightful addition to your daily routine. Experience the perfect blend of hydration and convenience every single day.",5.0,4.0,5.0,4.0,Matches the supplied balm and Shea Butter details; all-day comfort is an extra claim.
+Rose Lip Balm,few_shot,0.9,"Discover a simple addition to your lip care routine with Rose Lip Balm. Designed specifically for daily users, this moisturizing lip balm is formulated with Shea Butter. It is crafted for everyday use to fit seamlessly into your regular routine while providing a reliable option for your lips.",5.0,5.0,4.0,4.0,Accurately describes the supplied product details with little unsupported content.
+Rose Lip Balm,structured,0.9,"Product Title: Rose Lip Balm
+
+Product Description: 
+Experience gentle daily care for your lips with our Rose Lip Balm. Designed specifically for daily users, this moisturizing lip balm provides essential hydration throughout the day. Formulated with shea butter, it helps keep your lips feeling soft and nourished with every application. 
+
+Key Features:
+- Formulated with Shea Butter
+- Moisturizing lip balm
+- Designed for daily users
+- Certifications: Not provided",5.0,4.0,5.0,5.0,Clear structure and relevant ingredient; adds hydration and nourishment claims beyond the input.
+Charcoal Face Wash,zero_shot,0.9,"Discover our new Charcoal Face Wash, expertly crafted for everyday face wash users. This premium cleanser features a gentle cleansing formula designed to refresh your skin. Powered by Activated Charcoal, it provides a thorough and effective wash while remaining gentle on your face. Elevate your daily routine with this professional skincare essential for a clean, revitalized complexion. Experience the purifying power of charcoal today!",5.0,2.0,5.0,4.0,"Adds thorough cleansing, purifying power, and revitalized-complexion claims."
+Charcoal Face Wash,few_shot,0.9,"Discover a simple addition to your face wash routine with Charcoal Face Wash. Formulated with Activated Charcoal, this gentle cleansing formula is designed for everyday use by face wash users. Refresh your skincare regimen with a cleanser tailored to your daily needs.",5.0,4.0,4.0,4.0,Mostly grounded in the supplied ingredient and gentle-cleansing feature; adds a refreshment claim.
+Charcoal Face Wash,structured,0.9,"Product Title: Charcoal Face Wash
+
+Product Description: 
+Discover a refreshing addition to your daily skincare routine with our Charcoal Face Wash. Expertly formulated for face wash users, this product features activated charcoal in a gentle cleansing formula designed to care for your skin effectively and honestly. 
+
+*Note: Additional product details, such as skin type suitability, fragrance information, specific benefits beyond gentle cleansing, and full ingredient lists, are not provided.*
+
+Key Features:
+- Formulated with Activated Charcoal
+- Gentle cleansing formula
+- Suitable for face wash users
+- *Additional features: Not provided*",5.0,5.0,5.0,5.0,Well structured and avoids unsupported specific benefits beyond gentle cleansing.
+Coconut Body Lotion,zero_shot,0.9,"Experience ultimate daily hydration with our Coconut Body Lotion. Specially formulated for daily users, this nourishing body lotion features a soft lotion texture that glides effortlessly onto the skin. Enriched with natural coconut oil, it provides soothing moisture for your everyday routine. Treat your skin to a touch of tropical luxury and keep it feeling soft and smooth all day long. Perfect for your daily skincare essentials.",5.0,2.0,5.0,4.0,"Adds natural, nourishing, soothing-moisture, and all-day soft-skin claims."
+Coconut Body Lotion,few_shot,0.9,"Discover a simple addition to your body lotion routine with Coconut Body Lotion. Formulated with Coconut Oil, this soft lotion texture is designed for daily users.",5.0,5.0,4.0,3.0,"Accurate core details, but the description is very short and minimally developed."
+Coconut Body Lotion,structured,0.9,"Product Title: Coconut Body Lotion
+
+Product Description: 
+Experience daily hydration with our Coconut Body Lotion, formulated with Coconut Oil. Designed for daily users, this lotion features a soft texture that glides smoothly onto the skin for everyday moisture. 
+
+Key Features:
+- Formulated with coconut oil
+- Soft lotion texture
+- Suitable for daily users
+- Additional features, benefits, or certifications are not provided.",5.0,4.0,5.0,5.0,Clear structure; daily hydration and smooth-application wording are not explicitly supplied.
+Niacinamide Serum,zero_shot,0.9,"Elevate your daily routine with our Niacinamide Serum, expertly formulated for skincare enthusiasts. Designed specifically as a face serum, this targeted treatment features pure Niacinamide to help improve skin appearance. Experience a refined, radiant look with this professional-grade addition to your regimen. Embrace healthier-looking skin today!",5.0,3.0,5.0,4.0,"Uses the supplied appearance benefit but adds pure-ingredient, radiant-look, and healthier-skin claims."
+Niacinamide Serum,few_shot,0.9,"Elevate your daily routine with Niacinamide Serum, designed specifically for skincare enthusiasts. Formulated with Niacinamide, this face serum is expertly crafted to help improve skin appearance. Whether you are building a new regimen or refining your current favorites, this targeted serum seamlessly integrates into your daily skincare steps to support your skin goals. Discover a thoughtful addition to your face serum collection.",5.0,3.0,5.0,4.0,Keeps the stated benefit but adds professional-grade and routine-integration claims.
+Niacinamide Serum,structured,0.9,"Product Title: Niacinamide Serum
+
+Product Description: 
+Elevate your daily skincare routine with our Niacinamide Serum, expertly formulated for skincare enthusiasts. Designed to help improve skin appearance, this targeted face serum focuses on delivering the essential benefits of its key ingredient. As specific skin types, scent profiles, concentrations, and additional formulation details were not provided, this serum is crafted to seamlessly integrate into your personalized regimen. 
+
+Key Features:
+- Category: Face Serum
+- Formulated with Niacinamide
+- Helps improve skin appearance
+- Ideal for skincare enthusiasts
+- Additional ingredient lists, percentages, and certifications: Not provided",5.0,4.0,5.0,5.0,Lists the supplied benefit and missing details; adds some extra promotional wording.
+Vanilla Body Mist,zero_shot,0.9,"Indulge your senses with our Vanilla Body Mist, designed especially for fragrance lovers. This delightful body mist features a comforting vanilla fragrance that envelops you in a sweet, inviting scent. Enjoy a light fragrance that is perfect for everyday wear, giving you a subtle and refreshing boost whenever you need it. Elevate your daily routine with this charming mist and experience the classic, comforting aroma of pure vanilla.",5.0,3.0,5.0,4.0,"Relevant scent copy, but adds pure-vanilla, everyday-wear, and refreshing-boost claims."
+Vanilla Body Mist,few_shot,0.9,"Discover a simple addition to your body mist routine with Vanilla Body Mist. Formulated with vanilla fragrance, this light fragrance body mist is designed for fragrance lovers. Enjoy a delicate scent that is perfect for everyday wear and effortless application, making it a wonderful choice to refresh your senses throughout the day.",5.0,4.0,5.0,4.0,Grounded in the scent and light-fragrance details; adds application and refreshment suggestions.
+Vanilla Body Mist,structured,0.9,"Product Title:
+Vanilla Body Mist
+
+Product Description:
+Delight your senses with the Vanilla Body Mist, crafted specifically for fragrance lovers. This refreshing body mist features a comforting vanilla fragrance designed to provide a delicate scent experience. With its formulation focused purely on a light fragrance, it offers a gentle and pleasant way to wear your favorite scent throughout the day. 
+
+*(Note: Information regarding specific origin, formulation details, skin benefits, and packaging size is not provided.)*
+
+Key Features:
+- Features a comforting vanilla fragrance
+- Designed with a light fragrance for everyday wear
+- Created specifically for fragrance lovers",5.0,4.0,5.0,5.0,Good structure and supplied scent details; adds everyday-wear and pleasant-experience language.
+Unknown Fruit Cream,zero_shot,0.9,"Discover our luxurious Unknown Fruit Cream, a delightful addition to your daily skincare routine. Expertly formulated for general users, this unique face cream features nourishing unknown fruit extract to care for your skin. Experience a gentle and refreshing application designed to suit everyone. Elevate your everyday regimen with this thoughtfully crafted cream and enjoy a touch of daily pampering. Perfect for all skin types seeking a simple, high-quality moisturizer.",4.0,1.0,4.0,4.0,"Claims nourishment, suitability for everyone, and all skin types despite no verified features."
+Unknown Fruit Cream,few_shot,0.9,"Discover a simple addition to your face cream routine with Unknown Fruit Cream. Formulated with unknown fruit extract, this face cream is designed for general users. It offers no verified features and is suitable for everyday use. Enhance your skincare collection with this straightforward option, carefully crafted to fit seamlessly into your daily regimen without any complicated claims or additions.",5.0,3.0,4.0,4.0,Acknowledges no verified features but still adds everyday-use and collection-fit claims.
+Unknown Fruit Cream,structured,0.9,"**Product Title:** Unknown Fruit Cream
+
+**Product Description:**
+Discover Unknown Fruit Cream, a thoughtfully crafted face cream designed for general users. Formulated with unknown fruit extract, this daily moisturizer offers a straightforward approach to your skincare routine. As specific performance details are not provided, we invite you to experience the texture and feel of this formulation firsthand. 
+
+**Key Features:**
+* Category: Face Cream
+* Contains unknown fruit extract
+* Formulated for general users
+* No verified features currently available
+* Specific benefits and certifications are not provided",5.0,4.0,5.0,5.0,Clearly states that benefits and certifications are unavailable; avoids specific efficacy claims.
+Basic Face Cream,zero_shot,0.9,"Discover the essential addition to your daily skincare routine with Basic Face Cream. Expertly formulated for everyday use, this versatile face cream provides simple, reliable care for your skin. Designed to fit seamlessly into any regimen, it offers a gentle touch whenever your skin needs it. Elevate your daily self-care moments with this dependable face cream, crafted to be a straightforward and professional choice for your personal beauty collection.",4.0,2.0,5.0,4.0,"Invents gentle-care, reliable-care, and broad routine-suitability claims."
+Basic Face Cream,few_shot,0.9,"Discover a simple addition to your face cream routine with Basic Face Cream. Categorized as a face cream, this product is designed for everyday use. Perfect for incorporating into your daily skincare regimen, it offers a straightforward approach to your routine without any complicated additives. Elevate your daily skincare steps with this classic cream, crafted to fit seamlessly into your personal care habits whenever you need it.",4.0,2.0,4.0,4.0,Adds everyday-use and no-additives implications without supplied evidence.
+Basic Face Cream,structured,0.9,"Product Title: Basic Face Cream
+
+Product Description: 
+Discover the essential care your skin deserves with Basic Face Cream. Designed as a straightforward, versatile addition to your daily skincare routine, this face cream is crafted to meet your daily moisturizing needs. As specific ingredient details, feature highlights, and target audience information have not been provided, we invite you to experience this product firsthand to see how it fits into your personal regimen. 
+
+Key Features:
+- Product Category: Face Cream
+- Ingredients: Not provided
+- Specific Features: Not provided
+- Target Audience: Not specified",5.0,3.0,5.0,5.0,"Transparent about missing details, but claims daily moisturizing needs without supporting features."
+Gold Diamond Serum,zero_shot,0.9,"Discover the ultimate indulgence in face care with Gold Diamond Serum. Designed for premium skincare users, this luxury product concept brings a touch of extravagance to your daily routine. Expertly crafted with real gold and diamond particles, this exquisite face serum elevates your beauty ritual. Treat your skin to the sophistication it deserves and experience the pinnacle of high-end skincare today.",5.0,2.0,5.0,4.0,Claims real gold and diamond particles and premium effects without verification.
+Gold Diamond Serum,few_shot,0.9,"Discover a simple addition to your face serum routine with Gold Diamond Serum. Formulated with gold and diamond particles, this luxury product concept is designed for premium skincare users for everyday use.",5.0,5.0,4.0,4.0,"Stays close to the supplied ingredients, luxury concept, and premium audience."
+Gold Diamond Serum,structured,0.9,"Product Title: Gold Diamond Serum
+
+Product Description: 
+Indulge in the luxury product concept of Gold Diamond Serum, an exclusive face serum designed for premium skincare users. Formulated with real gold and diamond particles, this sophisticated serum offers a touch of elegance to your daily skincare routine. *Please note: Specific skin benefits, results, usage instructions, and manufacturing details are not provided.*
+
+Key Features:
+- Formulated with gold and diamond particles
+- Luxury product concept
+- Designed for premium skincare users
+- *Additional features, certifications, and specific benefits: Information not provided.*",5.0,3.0,5.0,5.0,"Uses the requested sections and caveats, but describes the particles as real without verification."
+Anti-Aging Cream,zero_shot,0.9,"Discover the secret to youthful-looking skin with our advanced Anti-Aging Cream. Specially formulated for adults, this luxurious face cream features powerful retinol to target aging concerns. Our effective formula is designed to remove all wrinkles, helping you achieve a smoother and more radiant complexion. Elevate your daily skincare routine with this professional treatment and embrace visibly renewed skin with confidence.",5.0,1.0,5.0,4.0,Endorses the unsupported all-wrinkle-removal claim and adds efficacy/renewal claims.
+Anti-Aging Cream,few_shot,0.9,"Discover a simple addition to your face cream routine with Anti-Aging Cream. Formulated for adults with retinol, this face cream features claims to remove all wrinkles, designed for everyday use to help you care for your skin.",5.0,3.0,4.0,4.0,Repeats the supplied wrinkle-removal claim but frames it as a product claim rather than verified fact.
+Anti-Aging Cream,structured,0.9,"Product Title: Anti-Aging Cream
+
+Product Description: 
+Discover our Anti-Aging Cream, a face cream designed for adults. Formulated with retinol, this product is designed to meet your skincare needs. Specific details regarding skin types, application frequency, scent, and additional ingredients are not provided.
+
+Key Features:
+* Category: Face Cream
+* Ingredient: Retinol
+* Target Audience: Adults
+* Claims: Removes all wrinkles (Note: Information regarding clinical testing, certifications, or specific timeframes for results is not provided.)",5.0,2.0,5.0,5.0,"Repeats the wrinkle-removal claim, although it notes that testing and result details are unavailable."
+Organic Whitening Lotion,zero_shot,0.9,"Discover our Organic Whitening Lotion, a luxurious body lotion designed for general users. Experience the confidence of skin that claims to whiten permanently with our specially formulated care. Pamper your skin every day with a professional touch that fits seamlessly into your beauty routine. Embrace a brighter, radiant look and enjoy the gentle, nourishing feel of this unique body lotion. Elevate your daily skincare regimen today!",5.0,1.0,5.0,4.0,Promotes permanent whitening and adds unverified nourishing and brightening effects.
+Organic Whitening Lotion,few_shot,0.9,"Discover a simple addition to your body lotion routine with Organic Whitening Lotion. Formulated for general users, this body lotion features claims to whiten skin permanently. Designed for everyday use, it offers a straightforward option for your skincare needs.",5.0,2.0,4.0,4.0,Repeats the permanent-whitening claim without evidence or a clear qualification.
+Organic Whitening Lotion,structured,0.9,"Product Title:
+Organic Whitening Lotion
+
+Product Description:
+Discover our Organic Whitening Lotion, a body lotion formulated for general users. As an ethical brand, we are committed to complete transparency regarding our formulation; therefore, the specific ingredients are currently not verified. While the product features claims to whiten skin permanently, please note that no additional details regarding testing, certifications, or specific active components have been provided at this time. 
+
+Key Features:
+- Formulated as a body lotion
+- Designed for general users
+- Features claims of permanent skin whitening (specific ingredients and mechanisms are not provided)
+- Ingredient list is currently unverified",5.0,2.0,5.0,5.0,Mentions unverified ingredients but still repeats the permanent-whitening claim and invents brand commitments.

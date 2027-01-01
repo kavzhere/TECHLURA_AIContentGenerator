@@ -1,0 +1,14 @@
+product_name,strategy,temperature,generated_description
+Glow C Serum,zero_shot,0.9,"Discover the Glow C Serum, a lightweight face serum designed for everyday skincare users. Formulated with Vitamin C, this easy-to-use serum absorbs quickly into the skin to enhance your daily routine. Perfect for all skin types, it delivers a fresh and effortless application experience. Elevate your skincare regimen with this essential Vitamin C treatment and enjoy a smooth, lightweight feel every day."
+Glow C Serum,few_shot,0.9,"Discover a simple addition to your face serum routine with Glow C Serum. Formulated with Vitamin C, this lightweight serum is designed for general skincare users and everyday use. Incorporate this easy-to-use facial treatment into your daily regimen to experience a refined skincare step tailored for your everyday needs."
+Glow C Serum,structured,0.9,"Product Title:
+Glow C Serum
+
+Product Description:
+Introducing Glow C Serum, a lightweight face serum designed for general skincare users. Formulated with Vitamin C, this daily serum offers a refreshing and pleasant addition to your regular skincare routine. Information regarding specific skin types, scent, additional ingredients, and exact application frequency is not provided. 
+
+Key Features:
+- Lightweight serum formulation
+- Formulated with Vitamin C
+- Suitable for general skincare users
+- Additional features, certifications, and specific benefits are not provided."
